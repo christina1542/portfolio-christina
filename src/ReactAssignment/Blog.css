@@ -1,0 +1,10 @@
+.blog-container {
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-image {
+  width: 350px;
+  height: 300px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
